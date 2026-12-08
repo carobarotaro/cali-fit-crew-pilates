@@ -1,0 +1,1 @@
+{"name": "Cali Fit", "short_name": "Cali Fit", "start_url": "/", "scope": "/", "display": "standalone", "background_color": "#fff7fa", "theme_color": "#fff7fa", "icons": [{"src": "/assets/cali-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/assets/cali-512.png", "sizes": "512x512", "type": "image/png"}]}
